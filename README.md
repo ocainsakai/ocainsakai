@@ -3,7 +3,7 @@
 🎮 Game Developer | 💻 Software Engineer | 🇻🇳 From Vietnam  
    
 ## 🛠️ Kỹ năng chính
-- 🧩 Unity C# ![Unity](https://img.shields.io/badge/Unity-blue?logo=unity) ![C#](https://img.shields.io/badge/C%23-8.0-blueviolet?logo=csharp)
+- Unity C#
 - AI workflow
 ## 📫 Liên hệ
 
